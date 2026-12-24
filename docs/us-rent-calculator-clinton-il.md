@@ -1,0 +1,13 @@
+# Clinton, IL Rent Calculator: How Much Can I Afford?
+
+> The typical rent in Clinton, IL is $934. To keep it at 30% of income, you need about $37,360 a year; the median household makes $62,323.
+
+## What the data shows
+
+1. What rent can I afford on $60,000 in Clinton? $1,500 a month at 30% of income, above the typical rent.
+2. The typical rent in Clinton, IL is $934. To keep it at 30% of income, you need about $37,360 a year; the median household makes $62,323.
+3. What salary do you need to rent in Clinton? About $37,360 a year for the typical rent of $934.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent-calculator/clinton-il](https://www.aptologia.com/us/rent-calculator/clinton-il)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
