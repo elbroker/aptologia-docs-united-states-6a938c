@@ -1,0 +1,12 @@
+# 11 Apartments for Rent in ZIP 94710 (Berkeley area) with Washer and Dryer
+
+> Apartments for Rent in ZIP 94710 (Berkeley area) with Washer and Dryer: 11 listings, from $3,262. Median $3,616/mo. Prices in USD per month. Figures from…
+
+## Highlights
+
+1. How many apartments with washer and dryer for rent in ZIP 94710 (Berkeley area) are there? 11 active listings as of December 18, 2026, without duplicates.
+2. What is the median rent of apartments with washer and dryer for rent in ZIP 94710 (Berkeley area)? There are 11 apartments with washer and dryer for rent in ZIP 94710 (Berkeley area) today. The median rent is $3,616 per month; 8 in 10 are between $3,262 and $4,533. Per sq ft: $4.40.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/berkeley-ca/94710/washer-dryer](https://www.aptologia.com/us/rent/berkeley-ca/94710/washer-dryer)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
