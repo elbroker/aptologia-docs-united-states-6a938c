@@ -1,0 +1,13 @@
+# Average Rent in ZIP 93921 (Carmel-by-the-Sea, CA): $3,498/mo (Dec 2026)
+
+> The typical rent in ZIP 93921 (Carmel-by-the-Sea, CA) is $3,498 per month: the median of 36 rentals listed in December 2026. 8 in 10 ask between $1,800 and…
+
+## Key findings
+
+1. What is the average rent in ZIP 93921 (Carmel-by-the-Sea, CA)? The typical rent in ZIP 93921 (Carmel-by-the-Sea, CA) is $3,498 per month: the median of 36 rentals listed in December 2026. 8 in 10 ask between $1,800 and $7,500.
+2. How much is a 2-bedroom in ZIP 93921 (Carmel-by-the-Sea, CA)? $5,200 per month, the median of 13 two-bedroom rentals.
+3. What income do I need to rent in ZIP 93921 (Carmel-by-the-Sea, CA)? About $139,900 a year before taxes, so a $3,498 rent is 30% of your income.
+
+**Full data page on Aptologia:** [https://www.aptologia.com/us/rent/carmel-by-the-sea-ca/93921/average-rent](https://www.aptologia.com/us/rent/carmel-by-the-sea-ca/93921/average-rent)
+
+Source: [Aptologia US](https://www.aptologia.com/us) · Open housing, income & demographic data · License CC BY 4.0
